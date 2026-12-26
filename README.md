@@ -4,6 +4,20 @@ A modern fintech-styled web application for tracking, filtering, analyzing, and 
 
 Built with a **React + Vite + Tailwind CSS + Lucide + Recharts** frontend and a **FastAPI** backend reusing shared Python data helpers (`core/data.py`). The original Streamlit entry point (`expense.py`) is also included.
 
+## Screenshots
+
+### Dashboard (Dark Mode)
+![Dashboard Dark Mode](docs/screenshots/dashboard-dark.png)
+
+### Dashboard (Light Mode)
+![Dashboard Light Mode](docs/screenshots/dashboard-light.png)
+
+### Analytics
+![Analytics](docs/screenshots/analytics-dark.png)
+
+### Budgets
+![Budgets](docs/screenshots/budgets-dark.png)
+
 ## Features
 
 - **Dashboard** — Personalized greeting, live search, notification alerts popover, four KPI cards (**Total Balance**, **Total Income**, **Total Expenses**, **Monthly Savings**), quick actions, **Income vs Expenses** bar chart, **Expense Breakdown** donut chart, **Spending Trends** area chart, and recent transactions.
